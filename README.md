@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="1001547609" src="https://github.com/user-attachments/assets/e33a1005-bb42-434d-8a93-1c78d38a0f6c" />
 
 
 # R12 Kernel
