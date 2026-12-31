@@ -32,8 +32,8 @@ You flash this kernel with your own risk. Make sure to create a stock kernel bac
 @bimoalfarrabi, @kvsnr113 & @kenaidi01 for helping   
 @rsuntk for RKSU  
 @tiann for base KernelSU  
-@rifsxd for KernelSU Next 
-@re-noroi for NoroiSU personal Fork
+@rifsxd for KernelSU Next  
+@re-noroi for NoroiSU personal Fork  
 @EmanuelCN & @hdzungx for base tree kernel  
 @simonpunk & @sidex15 for susfs  
 @osm0sis for AnyKernel Framework  
